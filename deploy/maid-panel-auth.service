@@ -1,0 +1,18 @@
+[Unit]
+Description=maid-bot panel login gateway
+After=network.target maid-bot.service
+Wants=maid-bot.service
+
+[Service]
+User=maid-bot
+Group=maid-bot
+WorkingDirectory=/opt/maid-bot
+EnvironmentFile=/etc/maid-bot/panel.env
+ExecStart=/usr/bin/node /opt/maid-bot/src/server/panel-auth-gateway.ts
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

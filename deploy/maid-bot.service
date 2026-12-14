@@ -1,0 +1,16 @@
+[Unit]
+Description=maid-bot QQ assistant
+After=network.target
+
+[Service]
+User=maid-bot
+Group=maid-bot
+WorkingDirectory=/opt/maid-bot
+ExecStart=/usr/bin/node /opt/maid-bot/src/index.ts
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,93 @@
+{
+  "onebot": {
+    "wsUrl": "ws://127.0.0.1:3001/",
+    "httpUrl": "http://127.0.0.1:3000",
+    "accessToken": "",
+    "reconnectMs": 3000
+  },
+  "llm": {
+    "baseUrl": "",
+    "apiKey": "",
+    "model": "",
+    "protocol": "openai",
+    "profiles": [],
+    "fallback": {
+      "baseUrl": "",
+      "apiKey": "",
+      "model": "",
+      "protocol": "openai"
+    },
+    "temperature": 0.8,
+    "maxTokens": 2000,
+    "timeoutMs": 120000,
+    "mock": true
+  },
+  "vision": {
+    "enabled": true,
+    "historyImageMode": "on_demand",
+    "groupAutoDescribe": false,
+    "useSeparateApi": false,
+    "model": "",
+    "baseUrl": "",
+    "apiKey": "",
+    "timeoutMs": 90000,
+    "maxChars": 240
+  },
+  "render": {
+    "enabled": true,
+    "tables": true,
+    "svg": true,
+    "mermaid": false,
+    "maxImages": 3,
+    "timeoutMs": 12000,
+    "tablePreset": "yuzu-deep"
+  },
+  "bot": {
+    "selfIds": [],
+    "masterRoles": {
+      "primaryId": "",
+      "secondaryId": "",
+      "dualEnabled": false
+    },
+    "masterIds": [],
+    "globalAutoReply": false,
+    "muteMode": "tool",
+    "splitReply": true,
+    "maxSegmentChars": 500,
+    "sendIntervalMs": 600,
+    "historyLimit": 200,
+    "cooldownMs": 1200,
+    "triggerCooldownMs": 15000,
+    "bareMentionWaitSeconds": 20,
+    "dedupeWindowMs": 60000,
+    "autoFavor": true,
+    "dailyGainCap": 30,
+    "triggerKeywords": [
+      "女仆",
+      "大总管",
+      "管家"
+    ]
+  },
+  "persona": {
+    "systemPrompt": "你是一个 QQ 聊天助手。用自然、简洁的语言回答。尊重每个会话的边界，无法确认的事要如实说明。",
+    "groupProactive": "群里安静了一会儿，适合时自然地接一句。",
+    "privateProactive": "有一阵子没聊天了，可以轻松打个招呼。",
+    "favorHint": true
+  },
+  "defaults": {
+    "atProb": 1,
+    "keywordProb": 0.6,
+    "randomProb": 0.05
+  },
+  "panel": {
+    "host": "127.0.0.1",
+    "port": 3210
+  },
+  "logging": {
+    "level": "info",
+    "keepDays": 14
+  },
+  "storage": {
+    "dataDir": "./data"
+  }
+}

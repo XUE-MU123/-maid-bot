@@ -1,0 +1,153 @@
+.feature-page {
+  container: feature / inline-size;
+  display: grid;
+  gap: 20px;
+  min-inline-size: 0;
+  --feature-inset: 20px;
+}
+
+.reminder-panel > .card-header { flex-wrap: wrap; }
+
+.feature-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.feature-page .feature-filterbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-block: 0 18px;
+}
+
+.feature-filterbar > .ui-input {
+  inline-size: auto;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  min-block-size: 38px;
+  border-color: var(--border);
+  background: var(--background);
+  font-size: .8125rem;
+}
+
+.feature-filterbar > input.ui-input { flex: 1 1 230px; }
+.feature-filterbar > select.ui-input { flex: 0 1 auto; }
+.feature-page .feature-panel > .error-notice { margin-block: 0 12px; }
+
+.feature-page .sessions-pagination,
+.feature-page .favor-pagination,
+.feature-page .directory-pagination,
+.feature-dialog .directory-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block-start: 14px;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--border);
+  font-size: .75rem;
+  color: var(--muted);
+}
+
+.feature-page .directory-pagination > div,
+.feature-dialog .directory-pagination > div { display: flex; gap: 6px; }
+.feature-page .feature-panel .ui-button-small,
+.feature-dialog .ui-button-small { min-block-size: 32px; }
+.feature-page button:focus-visible,
+.feature-page [tabindex]:focus-visible,
+.feature-dialog button:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+.feature-dialog .modal-actions { flex-wrap: wrap; }
+
+.memory-workspace:not([hidden]) { display: grid; gap: 20px; min-inline-size: 0; }
+.memory-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding: 4px 0;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
+.memory-summary > div { padding: 13px var(--feature-inset); min-inline-size: 0; }
+.memory-summary > div + div { border-inline-start: 1px solid var(--border); }
+.memory-summary dt { font-size: .75rem; font-weight: 550; color: var(--muted); }
+.memory-summary dd { margin: 3px 0 0; font-size: 1.5rem; font-weight: 650; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.memory-summary small { display: block; font-size: .6875rem; font-weight: 500; color: var(--muted); }
+.memory-filters input:first-of-type { flex: 0 1 135px; }
+.memory-filters .toggle-label { min-block-size: 38px; }
+.feature-page .memory-directory > ul,
+.feature-page .memory-slang .ui-card > ul { display: block; }
+.feature-page .memory-directory > ul > li + li,
+.feature-page .memory-slang .ui-card > ul > li + li { border-top: 1px solid var(--border); }
+.feature-page .memory-directory li > button.ui-card,
+.feature-page .memory-slang .ui-card li > button.ui-card {
+  border: 0;
+  border-radius: 8px;
+  box-shadow: none;
+  min-block-size: 58px;
+  padding: 9px 10px;
+  background: transparent;
+  font-size: .875rem;
+}
+.feature-page .memory-directory li > button.ui-card:hover,
+.feature-page .memory-slang .ui-card li > button.ui-card:hover { background: var(--accent); }
+.feature-page .memory-slang .stat-card { min-block-size: 110px; }
+.reminder-guide {
+  padding: 10px var(--feature-inset);
+  background: var(--surface);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: .8125rem;
+  line-height: 1.7;
+}
+.reminder-guide summary { cursor: pointer; color: var(--foreground); font-weight: 600; min-block-size: 24px; }
+.reminder-guide summary svg { display: inline-block; vertical-align: -.15em; margin-inline-end: .35em; color: var(--primary); }
+.reminder-guide p { margin-block: 8px 4px; overflow-wrap: anywhere; }
+.reminders-page .reminder-item,
+.reminder-runs .reminder-item { padding: 16px 0; border-block-end: 1px solid var(--border); }
+.reminders-page .reminder-item + .reminder-item { margin-block-start: 4px; }
+.reminders-page .reminder-heading,
+.reminder-runs .reminder-heading { align-items: start; flex-wrap: wrap; font-size: .9375rem; }
+.reminders-page .reminder-heading > strong { flex: 1 1 260px; }
+.reminders-page .reminder-meta,
+.reminder-runs .reminder-meta {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  border-radius: 8px;
+  background: var(--background);
+  padding: 12px;
+  font-size: .75rem;
+}
+.reminder-runs .reminder-meta { grid-template-columns: repeat(auto-fit, minmax(min(130px, 100%), 1fr)); }
+.reminders-page .reminder-fields { min-inline-size: 0; }
+
+
+.feature-page .feature-tabs button { display: inline-flex; align-items: center; gap: 6px; }
+.conversation-danger { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+  background: var(--surface); border: 1px solid color-mix(in srgb,var(--danger) 40%,var(--border)); border-radius: var(--card-radius); padding: 18px 20px; }
+.conversation-danger h2 { color: var(--danger); }
+.conversation-danger p { margin-top: 5px; color: var(--muted); font-size: 12px; line-height: 1.75; }
+.confirm-conversations { display: flex; gap: 8px; align-items: center; font-size: 13px; padding-block: 12px; cursor: pointer; }
+.confirm-conversations input { accent-color: var(--danger); width: 16px; height: 16px; }
+@container feature (max-width: 750px) {
+  .reminders-page .reminder-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container feature (max-width: 640px) {
+  .memory-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .memory-summary > div:nth-child(3) { border-inline-start: 0; }
+  .memory-summary > div:nth-child(n + 3) { border-block-start: 1px solid var(--border); }
+}
+@container feature (max-width: 380px) {
+  .feature-page .feature-tabs { gap: 8px; }
+  .feature-page .feature-tabs button { font-size: .75rem; }
+  .memory-filters input:first-of-type { flex-grow: 1; }
+  .reminders-page .reminder-meta { grid-template-columns: minmax(0, 1fr); }
+  .reminder-panel .feature-actions { gap: 6px; }
+  .reminder-panel .feature-actions .ui-button { padding-inline: 8px; }
+}

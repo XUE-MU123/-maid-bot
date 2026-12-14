@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import { mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { LogSources } from '../src/modules/log-sources.ts';
+const root = mkdtempSync(join(tmpdir(), 'maid-log-sources-test-'));
+const source = {messageId:'-1',senderId:'111111',senderName:'甲',text:'完整原文\n换行',images:[{id:'a'.repeat(64)}],quoted:{messageId:'-2',senderId:'222222',senderName:'乙',text:'引用原文'}};
+const a=new LogSources(root);a.put('g:700321',source);
+assert.deepEqual(a.get('g:700321','-1'),source);
+assert.equal(a.get('g:654321','-1'),null);
+assert.deepEqual(new LogSources(root).get('g:700321','-1'),source);
+a.put('g:700321',{...source,senderId:'333333'});assert.equal(a.get('g:700321','-1'),null);
+console.log('log-sources 4/4 passed: complete, scoped, restart, conflict');

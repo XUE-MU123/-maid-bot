@@ -1,0 +1,41 @@
+.settings-layout, .settings-workspace { display: grid; gap: 14px; grid-template-columns: minmax(0,1fr); }
+.settings-navigation { padding: 6px; gap: 5px; }
+.settings-navigation button { min-height: 37px; }
+.settings-actions { top: 7px; bottom: auto; padding: 10px 16px; flex-wrap: wrap; gap: 8px; z-index: 4; }
+.settings-actions > div { flex-wrap: wrap; }
+.settings-page .settings-stack { gap: 14px; }
+.settings-page .settings-stack > .ui-card { padding: 18px 20px; }
+.settings-page .form-grid { gap: 15px 20px; }
+.settings-page .card-header { margin-bottom: 14px; }
+.settings-page .card-header h2, .settings-page summary { font-size: 15px; font-weight: 600; }
+.settings-page .ui-field label { font-size: 13px; }
+.settings-page .ui-field p { font-size: 12px; }
+.settings-page .ui-field, .settings-page .ui-field > div { min-width: 0; }
+.settings-page .settings-test-actions { margin: 12px 0 0; padding: 0; border: none; background: transparent; }
+.running-model, .profile-target { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+.running-model > div { min-width: 0; }
+.running-model b { font-size: 18px; overflow-wrap: anywhere; }
+.running-model p, .profile-target span { color: var(--muted); font-size: 12px; margin-top: 3px; overflow-wrap: anywhere; }
+.profile-section { border-top: 1px solid var(--border); padding-top: 16px; margin-top: 16px; display: grid; gap: 18px; grid-template-columns: minmax(0,1fr); }
+.profile-preview { display: grid; gap: 12px; min-width: 0; }
+.profile-target { background: var(--subtle); font-size: 13px; padding: 12px; border-radius: 10px; overflow-wrap: anywhere; }
+.settings-page .fallback-card > details { margin: 0; padding: 0; border: none; }
+.settings-page details:not([open]) > summary { margin-bottom: 0; }
+.settings-page fieldset { min-inline-size: 0; }
+.settings-page input, .settings-page select, .settings-page textarea { scroll-margin-top: 100px; }
+@media(max-width:767px) {
+  .settings-page .settings-stack > .ui-card { padding: 14px; }
+  .settings-navigation { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 3px; }
+  .settings-navigation button { display: flex; align-items: center; padding: 6px 3px; gap: 4px; font-size: 12px; }
+  .settings-navigation button svg { width: 14px; }
+  .settings-actions { padding: 8px 10px; top: 4px; }
+  .settings-actions .muted, .settings-actions svg:not(.animate-spin) { display: none; }
+  .settings-actions .ui-button { padding-inline: 9px; min-height: 38px; }
+  .settings-page .running-model p { margin: 4px 0 0; }
+}
+@media(max-width:375px) {
+  .settings-navigation button svg { display: none; }
+  .settings-actions .ui-button { padding-inline: 6px; font-size: 11px; }
+}
+
+.model-result { overflow-wrap: anywhere; }
